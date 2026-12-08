@@ -9,7 +9,7 @@
 
 # Cybersecurity · Penetration Testing · Engineering
 
-I'm a cybersecurity practitioner and Electronics & Communications Engineer with **professional penetration-testing experience** and a background in enterprise technical solutions. Based in Egypt, I work across authorized security assessment, web and API testing, Linux and Windows systems, and practical automation.
+I'm a cybersecurity practitioner and Electronics & Communications Engineer with **professional penetration-testing experience** and a background in enterprise technical solutions. Based in Egypt, I investigate web applications, APIs and network-accessible services, reproduce security weaknesses in authorized environments, and document evidence, impact and remediation. My engineering foundation includes REST integrations, Windows/Linux troubleshooting and repeatable automation.
 
 [Portfolio](https://mostafa-ahmed-1970f.web.app/) · [LinkedIn](https://www.linkedin.com/in/mostafa-ahmed-abdelrazik) · [Repositories](https://github.com/M0stafaAhmed?tab=repositories)
 
@@ -69,19 +69,21 @@ Task-oriented reference for permissions, processes, services, networking, storag
 
 ## Technical capabilities
 
-**Security assessment** — Web security, API testing, Nmap, Burp Suite, Wireshark, Kali Linux.
+**Security assessment** — Attack-surface analysis, reconnaissance, enumeration, vulnerability assessment, manual validation, privilege escalation, evidence-based reporting and remediation.
 
-**Networking & systems** — TCP/IP, HTTP/HTTPS, Linux, Windows, Active Directory fundamentals.
+**Web & API security** — Access control and IDOR, SQL injection, XSS, file handling, SSRF, insecure deserialization, HTTP request/response analysis and REST/JSON. Vulnerability techniques exercised in authorized training and assessment contexts.
 
-**Scripting & engineering** — Python, Bash, Zsh, PowerShell, Git, REST APIs.
+**Networking & systems** — TCP/IP, DNS, SSH, VPNs, packet inspection, Linux permissions and services, Windows services and event logs, Active Directory fundamentals.
+
+**Tools & automation** — Nmap, Burp Suite, Wireshark, TShark, tcpdump, Kali Linux, Python, Bash, Zsh, PowerShell, Windows Batch and Git.
 
 <sub>Tools and techniques are drawn from professional experience, project code, and authorized training—not a claim of equal mastery or vendor certification.</sub>
 
 ## Professional background
 
-- **Penetration Tester (Part-Time) · Orchida-Tax · May–Oct 2026** — authorized assessment activities, controlled vulnerability validation, technical findings, and remediation-oriented reporting.
-- **Technical Solution Engineer · Orchida-Tax · Sep 2024–Oct 2026** — enterprise applications, e-invoicing/REST integrations, HTTP/JSON troubleshooting, Windows services, and functional testing.
-- **Penetration Testing Intern · IT Gate Academy · training started Oct 2025** — structured lab work on web vulnerabilities, service enumeration, misconfigurations, and Linux privilege escalation.
+- **Penetration Tester (Part-Time) · Orchida-Tax · May–Oct 2026** — authorized assessments of web applications, systems and network-accessible services; controlled technical validation, reproduction conditions, impact and remediation reporting.
+- **Technical Solution Engineer · Orchida-Tax · Sep 2024–Oct 2026** — enterprise applications and e-invoicing/REST integrations; HTTP/JSON diagnostics, Windows services and logs, functional testing, defect reproduction and technical documentation.
+- **Penetration Testing Intern · IT Gate Academy · training started Oct 2025** — structured authorized labs covering reconnaissance, web vulnerability reproduction, service enumeration, initial access and Linux privilege escalation.
 
 **Education:** B.Eng. in Electronics & Communications Engineering (2023).
 
