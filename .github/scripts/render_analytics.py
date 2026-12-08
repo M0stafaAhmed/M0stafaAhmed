@@ -13,6 +13,9 @@ METRICS = (('stars', 'Stars earned'), ('commits', 'Commits · last year'),
 COLORS = ('#67E8F9', '#C4B5FD', '#86EFAC', '#FCD68D', '#FDA4AF', '#93C5FD')
 
 
+ACTIVITY_MOTION = '<style>@media(prefers-reduced-motion:reduce){.activity-motion{display:none!important}}</style><g class="activity-motion" aria-hidden="true" pointer-events="none"><g transform="translate(291 76)" opacity="0"><animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.04;0.15;0.20;1" dur="12s" repeatCount="indefinite"/><path d="M0 -10 3 -3 10 -3 5 2 6 9 0 5 -6 9 -5 2 -10 -3 -3 -3Z" fill="none" stroke="#FCD68D" stroke-width="1.6" stroke-linejoin="round"><animateTransform attributeName="transform" type="rotate" values="-15;0;15;15" keyTimes="0;0.07;0.15;1" dur="12s" repeatCount="indefinite"/></path></g><g transform="translate(596 76)" opacity="0" stroke="#67E8F9" stroke-width="1.6" fill="none"><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.20;0.24;0.35;0.40;1" dur="12s" repeatCount="indefinite"/><path d="M-13 0H13"/><circle cx="-10" r="3" fill="#142238"/><circle r="3" fill="#142238"/><circle cx="10" r="3" fill="#142238"/><circle cx="-10" r="2.3" fill="#67E8F9" stroke="none"><animate attributeName="cx" values="-10;-10;10;10" keyTimes="0;0.23;0.35;1" dur="12s" repeatCount="indefinite"/></circle></g><g transform="translate(291 167)" opacity="0" fill="none" stroke="#C4B5FD" stroke-width="1.6" stroke-linecap="round"><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.40;0.44;0.55;0.60;1" dur="12s" repeatCount="indefinite"/><path d="M-6 -6V6M6 -6V-2Q6 3 -6 3" stroke-dasharray="32" stroke-dashoffset="32"><animate attributeName="stroke-dashoffset" values="32;32;0;0" keyTimes="0;0.42;0.53;1" dur="12s" repeatCount="indefinite"/></path><circle cx="-6" cy="-8" r="2.5"/><circle cx="-6" cy="8" r="2.5"/><circle cx="6" cy="-8" r="2.5"/></g><g transform="translate(596 167)" opacity="0"><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.60;0.64;0.75;0.80;1" dur="12s" repeatCount="indefinite"/><circle r="8" fill="none" stroke="#FDA4AF" stroke-width="1.5"/><path d="M0 -4V1M0 4h.1" stroke="#FDA4AF" stroke-width="1.6" stroke-linecap="round"/><circle r="8" fill="none" stroke="#FDA4AF" opacity="0"><animate attributeName="r" values="8;8;12;12" keyTimes="0;0.64;0.74;1" dur="12s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;0;.65;0;0" keyTimes="0;0.63;0.65;0.75;1" dur="12s" repeatCount="indefinite"/></circle></g><rect x="21.5" y="238.5" width="597" height="61" rx="7" fill="none" stroke="#C4B5FD" stroke-width="2" opacity="0"><animate attributeName="opacity" values="0;0;.85;.85;0;0" keyTimes="0;0.80;0.84;0.92;0.97;1" dur="12s" repeatCount="indefinite"/></rect></g>'
+
+
 def label(x, y, value, size=24, fill=INK, weight=500, anchor='start'):
     return f'<text x="{x}" y="{y}" font-size="{size}" fill="{fill}" font-weight="{weight}" text-anchor="{anchor}">{escape(str(value))}</text>'
 
@@ -52,6 +55,7 @@ def render_stats(data):
     body += label(36, 263, 'Repositories contributed to', 23, MUTED, 600)
     body += label(36, 287, 'Last year', 20, MUTED)
     body += label(602, 275, metrics[4][1], min(34, 280 // len(metrics[4][1])), VIOLET, 700, 'end')
+    body += ACTIVITY_MOTION
     return card('Public GitHub activity', '; '.join(f'{name}: {value}' for name, value in metrics), 321, body)
 
 
