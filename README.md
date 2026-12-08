@@ -61,17 +61,23 @@ Windows utility that extracts original embedded image data from PDFs with PyMuPD
 
 <sub>Python · Tkinter · PyMuPDF · PyInstaller</sub>
 
+![PDF image extraction concept: embedded image bytes are extracted and saved, not screenshots.](./assets/profile-v2/pdf-extractor.svg)
+
 ### [Zsh Mastery Academy](https://github.com/M0stafaAhmed/zsh-academy_final)
 
 Interactive seven-level learning platform covering CLI fundamentals, scripting, Zsh engineering, and pentesting automation.
 
 <sub>Zsh · JavaScript · Interactive education</sub>
 
+![Zsh curriculum concept: seven progressive levels with topics, quizzes and progress tracking.](./assets/profile-v2/zsh-academy.svg)
+
 ### [Linux Administration Reference](https://github.com/M0stafaAhmed/Linux-from-Basics-Professional-)
 
 Task-oriented reference for permissions, processes, services, networking, storage, troubleshooting, and secure administration.
 
 <sub>Linux · System administration · Technical documentation</sub>
+
+![Linux administration reference domains: files and access, processes, services, networking, storage and troubleshooting.](./assets/profile-v2/linux-reference.svg)
 
 ## Technical capabilities
 
