@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="522" viewBox="0 0 680 522" role="img" aria-labelledby="title desc">
+  <title id="title">Security assessment workflow</title>
+  <desc id="desc">Scope: define authorized boundaries. Discover: map the attack surface. Validate: reproduce and verify findings. Demonstrate: prove impact safely. Document: record evidence and limitations.</desc>
+  <rect x="1" y="1" width="678" height="520" rx="18" fill="#0B1020" stroke="#26354E" stroke-width="2"/>
+  <g font-family="Segoe UI, Arial, sans-serif">
+    <g fill="none" stroke="#526780" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M52 99v13m-4-5 4 5 4-5 M52 197v13m-4-5 4 5 4-5 M52 295v13m-4-5 4 5 4-5 M52 393v13m-4-5 4 5 4-5"/>
+    </g>
+    <g transform="translate(20 16)">
+      <rect width="640" height="82" rx="12" fill="#10232D" stroke="#22D3EE" stroke-opacity=".65"/>
+      <rect x="0" y="12" width="4" height="58" rx="2" fill="#22D3EE"/>
+      <rect x="14" y="15" width="36" height="52" rx="8" fill="#15343F"/>
+      <text x="32" y="47" text-anchor="middle" font-size="17" font-weight="700" fill="#67E8F9">01</text>
+      <g transform="translate(72 19)" stroke="#67E8F9" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round"><circle cx="22" cy="22" r="16"/><circle cx="22" cy="22" r="5"/><path d="M22 0v11 M22 33v11 M0 22h11 M33 22h11"/></g>
+      <text x="132" y="35" fill="#67E8F9" font-size="24" font-weight="700" letter-spacing="1">SCOPE</text>
+      <text x="132" y="60" fill="#D2DFED" font-size="19">Define authorized targets and boundaries.</text>
+      <g fill="none" stroke="#22D3EE" stroke-width="1.5" opacity=".6"><path d="M566 24h-12v12 M608 24h12v12 M554 46v12h12 M620 46v12h-12"/><rect x="576" y="32" width="22" height="18" rx="3"/></g>
+    </g>
+    <g transform="translate(20 114)">
+      <rect width="640" height="82" rx="12" fill="#13243A" stroke="#60A5FA" stroke-opacity=".65"/>
+      <rect x="0" y="12" width="4" height="58" rx="2" fill="#60A5FA"/>
+      <rect x="14" y="15" width="36" height="52" rx="8" fill="#1B3656"/>
+      <text x="32" y="47" text-anchor="middle" font-size="17" font-weight="700" fill="#93C5FD">02</text>
+      <g transform="translate(72 19)" stroke="#93C5FD" stroke-width="2.5" fill="none" stroke-linecap="round"><circle cx="22" cy="22" r="20"/><circle cx="22" cy="22" r="12" opacity=".5"/><path d="M22 22 36 8 M22 2v4 M42 22h-4 M22 42v-4 M2 22h4"/><circle cx="13" cy="27" r="2" fill="#93C5FD"/><circle cx="29" cy="32" r="2" fill="#93C5FD"/></g>
+      <text x="132" y="35" fill="#93C5FD" font-size="24" font-weight="700" letter-spacing="1">DISCOVER</text>
+      <text x="132" y="60" fill="#D2DFED" font-size="19">Map the attack surface and collect signals.</text>
+      <g fill="#13243A" stroke="#60A5FA" stroke-width="1.5" opacity=".7"><path d="M557 40 575 24 600 40 616 24 M575 24 581 58 600 40 616 58" fill="none"/><circle cx="557" cy="40" r="4"/><circle cx="575" cy="24" r="4"/><circle cx="600" cy="40" r="4"/><circle cx="616" cy="24" r="4"/><circle cx="581" cy="58" r="4"/><circle cx="616" cy="58" r="4"/></g>
+    </g>
+    <g transform="translate(20 212)">
+      <rect width="640" height="82" rx="12" fill="#102A25" stroke="#34D399" stroke-opacity=".65"/>
+      <rect x="0" y="12" width="4" height="58" rx="2" fill="#34D399"/>
+      <rect x="14" y="15" width="36" height="52" rx="8" fill="#164137"/>
+      <text x="32" y="47" text-anchor="middle" font-size="17" font-weight="700" fill="#6EE7B7">03</text>
+      <g transform="translate(72 19)" stroke="#6EE7B7" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M22 2 40 9v14c0 9-9 16-18 20C13 39 4 32 4 23V9Z"/><path d="m12 23 7 7 13-16"/></g>
+      <text x="132" y="35" fill="#6EE7B7" font-size="24" font-weight="700" letter-spacing="1">VALIDATE</text>
+      <text x="132" y="60" fill="#D2DFED" font-size="19">Reproduce findings; rule out false positives.</text>
+      <g fill="none" stroke="#34D399" stroke-width="2" opacity=".65" stroke-linecap="round" stroke-linejoin="round"><path d="m554 27 4 4 8-8 m-12 22 4 4 8-8 M577 27h40 M577 45h30"/></g>
+    </g>
+    <g transform="translate(20 310)">
+      <rect width="640" height="82" rx="12" fill="#302515" stroke="#FBBF24" stroke-opacity=".65"/>
+      <rect x="0" y="12" width="4" height="58" rx="2" fill="#FBBF24"/>
+      <rect x="14" y="15" width="36" height="52" rx="8" fill="#49361B"/>
+      <text x="32" y="47" text-anchor="middle" font-size="17" font-weight="700" fill="#FCD34D">04</text>
+      <g transform="translate(72 19)" stroke="#FCD34D" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round"><rect x="1" y="5" width="42" height="34" rx="5"/><path d="m10 15 9 7-9 7 M24 29h10"/></g>
+      <text x="132" y="35" fill="#FCD34D" font-size="24" font-weight="700" letter-spacing="1">DEMONSTRATE</text>
+      <text x="132" y="60" fill="#D2DFED" font-size="19">Prove impact safely and reproducibly.</text>
+      <g fill="none" stroke="#FBBF24" stroke-width="2" opacity=".65" stroke-linejoin="round"><path d="M554 57V24 M554 57h66 M561 49l15-10 11 4 23-20 m-10 0h10v10"/></g>
+    </g>
+    <g transform="translate(20 408)">
+      <rect width="640" height="82" rx="12" fill="#251D39" stroke="#A78BFA" stroke-opacity=".65"/>
+      <rect x="0" y="12" width="4" height="58" rx="2" fill="#A78BFA"/>
+      <rect x="14" y="15" width="36" height="52" rx="8" fill="#3A2C57"/>
+      <text x="32" y="47" text-anchor="middle" font-size="17" font-weight="700" fill="#C4B5FD">05</text>
+      <g transform="translate(72 19)" stroke="#C4B5FD" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M8 2h20l10 10v30H8Z M28 2v10h10 M15 20h16 M15 27h16 M15 34h11"/></g>
+      <text x="132" y="35" fill="#C4B5FD" font-size="24" font-weight="700" letter-spacing="1">DOCUMENT</text>
+      <text x="132" y="60" fill="#D2DFED" font-size="19">Record evidence, steps and limitations.</text>
+      <g fill="none" stroke="#A78BFA" stroke-width="1.5" opacity=".65" stroke-linecap="round"><rect x="565" y="22" width="40" height="36" rx="4"/><path d="M574 32h22 M574 40h22 M574 48h15 M610 29h7v36h-40v-4"/></g>
+    </g>
+    <text x="340" y="510" text-anchor="middle" fill="#94A3B8" font-size="13" letter-spacing="2">EVIDENCE FIRST · REPEATABLE BY DESIGN</text>
+  </g>
+</svg>

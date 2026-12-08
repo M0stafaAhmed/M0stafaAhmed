@@ -158,7 +158,7 @@ I focus on the step between *finding something interesting* and *proving it matt
 
 <div align="center">
 
-**SCOPE &nbsp;→&nbsp; DISCOVER &nbsp;→&nbsp; VALIDATE &nbsp;→&nbsp; DEMONSTRATE &nbsp;→&nbsp; DOCUMENT**
+<img src="./assets/security-workflow.svg" width="680" alt="Security workflow: Scope authorized boundaries, Discover the attack surface, Validate findings, Demonstrate impact, Document evidence and limitations." />
 
 <sub>Authorized scope · Repeatable steps · Explicit evidence · Honest limitations</sub>
 
