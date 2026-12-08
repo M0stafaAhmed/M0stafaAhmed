@@ -1,4 +1,6 @@
 from pathlib import Path
+from datetime import datetime, timezone
+from animated_cards import render_streak
 import re
 import sys
 import xml.etree.ElementTree as ET
@@ -45,6 +47,16 @@ def publish(source, repo):
         (out / name).write_bytes(data)
     if updated != original:
         readme.write_text(updated, encoding='utf-8')
+    # Optional streak snapshot must never block the existing two cards.
+    try:
+        with (source / 'streak.json').open('rb') as handle:
+            raw = handle.read(65537)
+        streak = render_streak(raw, datetime.now(timezone.utc).date().isoformat())
+        temp = out / 'streak.tmp'
+        temp.write_bytes(streak)
+        temp.replace(out / 'streak.svg')
+    except (OSError, ValueError, KeyError, TypeError, OverflowError) as exc:
+        print(f'Streak snapshot retained ({type(exc).__name__})', file=sys.stderr)
 
 
 if __name__ == '__main__':

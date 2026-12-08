@@ -63,21 +63,21 @@ Windows utility that extracts original embedded image data from PDFs with PyMuPD
 
 ![PDF image extraction concept: embedded image bytes are extracted and saved, not screenshots.](./assets/profile-v2/pdf-extractor.svg)
 
-### [Zsh Mastery Academy](https://github.com/M0stafaAhmed/zsh-academy_final)
-
-Interactive seven-level learning platform covering CLI fundamentals, scripting, Zsh engineering, and pentesting automation.
-
-<sub>Zsh · JavaScript · Interactive education</sub>
-
-![Zsh curriculum concept: seven progressive levels with topics, quizzes and progress tracking.](./assets/profile-v2/zsh-academy.svg)
-
 ### [Linux Administration Reference](https://github.com/M0stafaAhmed/Linux-from-Basics-Professional-)
 
 Task-oriented reference for permissions, processes, services, networking, storage, troubleshooting, and secure administration.
 
 <sub>Linux · System administration · Technical documentation</sub>
 
-![Linux administration reference domains: files and access, processes, services, networking, storage and troubleshooting.](./assets/profile-v2/linux-reference.svg)
+![Linux administration reference: task-oriented domain map of files and access, processes, services and logs, networking, storage, packages and security, with illustrative troubleshooting probes.](./assets/profile-v2/linux-reference.svg)
+
+### [Zsh Mastery Academy](https://github.com/M0stafaAhmed/zsh-academy_final)
+
+Interactive seven-level learning platform covering CLI fundamentals, scripting, Zsh engineering, and pentesting automation.
+
+<sub>Zsh · JavaScript · Interactive education</sub>
+
+![Zsh Mastery Academy: seven levels and 18 technical topics across command foundation, scripting engineering and pentest automation, with illustrative code examples and learning support.](./assets/profile-v2/zsh-academy.svg)
 
 ## Technical capabilities
 
@@ -103,7 +103,7 @@ Task-oriented reference for permissions, processes, services, networking, storag
 
 <div align="center">
 
-<img src="./assets/profile-v2/security-workflow.svg" width="680" alt="Security workflow: Scope authorized boundaries, Discover the attack surface, Validate findings, Demonstrate impact, Document evidence and limitations." />
+<img src="./assets/profile-v2/security-workflow.svg" width="680" alt="Evidence-first security assessment: authorized scope, discovery, validation with controls, supported impact and documentation; unsupported hypotheses return to discovery or remain unresolved." />
 
 <sub>Authorized scope · Repeatable steps · Explicit evidence · Honest limitations</sub>
 
@@ -126,14 +126,14 @@ I document failed hypotheses and prerequisites along with successful reproductio
 </a>
 
 <a href="https://github.com/M0stafaAhmed?tab=overview">
-  <img src="https://streak-stats.demolab.com/?user=M0stafaAhmed&amp;theme=dark&amp;background=0C1322&amp;border=40526C&amp;ring=C4B5FD&amp;fire=22D3EE&amp;currStreakLabel=67E8F9&amp;sideLabels=C3D1E4&amp;dates=C3D1E4&amp;stroke=40526C&amp;hide_border=false" alt="GitHub contribution streak statistics for Mostafa Ahmed" width="640" />
+  <img src="./assets/analytics/streak.svg" alt="GitHub contribution streak statistics for Mostafa Ahmed" width="640" />
 </a>
 
 </div>
 
 [Contribution history](https://github.com/M0stafaAhmed?tab=overview) · [Explore repositories](https://github.com/M0stafaAhmed?tab=repositories)
 
-<sub>The two local analytics snapshots are refreshed by the existing daily workflow. Contribution streaks are provided separately by the external GitHub Readme Streak Stats service. Public metrics may be cached or incomplete; repository language shares are not measures of professional proficiency.</sub>
+<sub>The local analytics snapshots are refreshed by the existing daily workflow. Streak data comes from the GitHub Readme Streak Stats service; the last successful snapshot is retained if the provider is unavailable. Public metrics may be cached or incomplete; repository language shares are not measures of professional proficiency.</sub>
 
 ## Connect
 

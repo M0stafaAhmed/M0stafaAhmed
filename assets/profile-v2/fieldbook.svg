@@ -2,4 +2,49 @@
 <title id="title">0xFieldbook publication architecture</title><desc id="desc">Conceptual publication model based on 40 Markdown documents, redaction and leak checks, static output with Pagefind. 45 pages, five machines, 74 original SVGs.</desc>
 <rect x="1" y="1" width="638" height="348" rx="16" fill="#0C1322" stroke="#40526C" stroke-width="2"/>
 <g font-family="Arial, Helvetica, sans-serif"><text x="22" y="37" font-size="32" font-weight="700" text-anchor="start" fill="#FCD68D">0xFieldbook</text><text x="618" y="36" font-size="19" font-weight="700" text-anchor="end" fill="#FCD68D">FIELD NOTES</text><rect x="20" y="56" width="600" height="177" rx="12" fill="#101925" stroke="#40526C"/><rect x="20" y="56" width="600" height="30" rx="10" fill="#26303E" stroke="none"/><circle cx="38" cy="71" r="4" fill="#FDA4AF" stroke="none"/><circle cx="52" cy="71" r="4" fill="#FCD68D" stroke="none"/><circle cx="66" cy="71" r="4" fill="#86EFAC" stroke="none"/><text x="86" y="77" font-size="19" font-weight="600" text-anchor="start" fill="#C3D1E4">Publication model</text><rect x="34" y="99" width="162" height="118" rx="7" fill="#182535" stroke="#40526C"/><g transform="translate(47 110) scale(0.9)"><path d="M2 5h11c3 0 3 3 3 5v23H5c-2 0-3-2-3-4zM16 10c0-2 0-5 3-5h13v24c0 2-1 4-3 4H16M8 13h4M8 21h4M21 13h5M21 21h5" stroke="#FCD68D" stroke-width="2.3" fill="none" stroke-linecap="round" stroke-linejoin="round" /></g><text x="88" y="132" font-size="24" font-weight="700" text-anchor="start" fill="#F1F5F9">Source</text><text x="47" y="167" font-size="23" font-weight="500" text-anchor="start" fill="#C3D1E4">Markdown</text><text x="47" y="197" font-size="20" font-weight="500" text-anchor="start" fill="#C3D1E4">40 documents</text><path d="M196 158H224" stroke="#FCD68D" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round" /><circle cx="224" cy="158" r="4" fill="#FCD68D" stroke="none"/><rect x="228" y="99" width="170" height="118" rx="7" fill="#1D293A" stroke="#40526C"/><g transform="translate(241 110) scale(0.86)"><path d="M16 2 29 7v11c0 8-6 13-13 17C9 31 3 26 3 18V7zM9 18l5 5 9-11" stroke="#67E8F9" stroke-width="2.3" fill="none" stroke-linecap="round" stroke-linejoin="round" /></g><text x="281" y="132" font-size="24" font-weight="700" text-anchor="start" fill="#F1F5F9">Validate</text><text x="241" y="167" font-size="22" font-weight="500" text-anchor="start" fill="#C3D1E4">Redaction</text><text x="241" y="197" font-size="20" font-weight="500" text-anchor="start" fill="#C3D1E4">Leak checks</text><path d="M398 158H426" stroke="#67E8F9" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round" /><circle cx="426" cy="158" r="4" fill="#67E8F9" stroke="none"/><rect x="430" y="99" width="176" height="118" rx="7" fill="#212B37" stroke="#40526C"/><g transform="translate(443 111) scale(0.86)"><path d="M13 2a11 11 0 1 0 0 22 11 11 0 1 0 0-22M22 22l10 10" stroke="#C4B5FD" stroke-width="2.3" fill="none" stroke-linecap="round" stroke-linejoin="round" /></g><text x="481" y="132" font-size="24" font-weight="700" text-anchor="start" fill="#F1F5F9">Publish</text><text x="443" y="167" font-size="22" font-weight="500" text-anchor="start" fill="#C3D1E4">Static site</text><text x="443" y="197" font-size="20" font-weight="500" text-anchor="start" fill="#C3D1E4">Pagefind</text><rect x="20" y="246" width="192" height="88" rx="10" fill="#142238" stroke="#40526C"/><text x="116" y="286" font-size="34" font-weight="700" text-anchor="middle" fill="#FCD68D">45</text><text x="116" y="315" font-size="22" font-weight="500" text-anchor="middle" fill="#C3D1E4">Pages</text><rect x="224" y="246" width="192" height="88" rx="10" fill="#142238" stroke="#40526C"/><text x="320" y="286" font-size="34" font-weight="700" text-anchor="middle" fill="#FCD68D">5</text><text x="320" y="315" font-size="22" font-weight="500" text-anchor="middle" fill="#C3D1E4">Machines</text><rect x="428" y="246" width="192" height="88" rx="10" fill="#142238" stroke="#40526C"/><text x="524" y="286" font-size="34" font-weight="700" text-anchor="middle" fill="#FCD68D">74</text><text x="524" y="315" font-size="22" font-weight="500" text-anchor="middle" fill="#C3D1E4">Original SVGs</text></g>
+<!-- fieldbook-motion:start -->
+<style>
+.fieldbook-motion { pointer-events: none; }
+@media (prefers-reduced-motion: reduce) {
+  .fieldbook-motion { display: none !important; }
+}
+</style>
+<g class="fieldbook-motion" aria-hidden="true">
+  <!-- Source: illuminate the document stage. -->
+  <rect x="35.5" y="100.5" width="159" height="115" rx="6" fill="none" stroke="#FCD68D" stroke-width="2.5" opacity="0">
+    <animate attributeName="opacity" values="0;0.9;0.9;0;0" keyTimes="0;0.06;0.19;0.28;1" dur="9s" repeatCount="indefinite"/>
+  </rect>
+  <!-- Transfer a publication packet to validation. -->
+  <circle cx="198" cy="158" r="3.5" fill="#FCD68D" opacity="0">
+    <animate attributeName="cx" values="198;198;224;224" keyTimes="0;0.21;0.31;1" dur="9s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.20;0.21;0.30;0.32;1" dur="9s" repeatCount="indefinite"/>
+  </circle>
+  <!-- Validation: highlight the gate and sweep a check across its clear divider. -->
+  <rect x="229.5" y="100.5" width="167" height="115" rx="6" fill="none" stroke="#67E8F9" stroke-width="2.5" opacity="0">
+    <animate attributeName="opacity" values="0;0;0.9;0.9;0;0" keyTimes="0;0.29;0.35;0.48;0.56;1" dur="9s" repeatCount="indefinite"/>
+  </rect>
+  <path d="M241 146H385" fill="none" stroke="#67E8F9" stroke-width="1.8" stroke-linecap="round" stroke-dasharray="144" stroke-dashoffset="144" opacity="0">
+    <animate attributeName="opacity" values="0;0;0.75;0.75;0;0" keyTimes="0;0.34;0.37;0.47;0.50;1" dur="9s" repeatCount="indefinite"/>
+    <animate attributeName="stroke-dashoffset" values="144;144;0;0" keyTimes="0;0.34;0.48;1" dur="9s" repeatCount="indefinite"/>
+  </path>
+  <!-- Transfer the validated packet to publication. -->
+  <circle cx="400" cy="158" r="3.5" fill="#67E8F9" opacity="0">
+    <animate attributeName="cx" values="400;400;426;426" keyTimes="0;0.50;0.60;1" dur="9s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.49;0.50;0.59;0.61;1" dur="9s" repeatCount="indefinite"/>
+  </circle>
+  <!-- Publication: violet highlight, followed by the published evidence metrics. -->
+  <rect x="431.5" y="100.5" width="173" height="115" rx="6" fill="none" stroke="#C4B5FD" stroke-width="2.5" opacity="0">
+    <animate attributeName="opacity" values="0;0;0.9;0.9;0;0" keyTimes="0;0.58;0.64;0.75;0.82;1" dur="9s" repeatCount="indefinite"/>
+  </rect>
+  <rect x="21.5" y="247.5" width="189" height="85" rx="9" fill="none" stroke="#FCD68D" stroke-width="2" opacity="0">
+    <animate attributeName="opacity" values="0;0;0.8;0.8;0;0" keyTimes="0;0.700;0.740;0.790;0.860;1" dur="9s" repeatCount="indefinite"/>
+  </rect>
+  <rect x="225.5" y="247.5" width="189" height="85" rx="9" fill="none" stroke="#FCD68D" stroke-width="2" opacity="0">
+    <animate attributeName="opacity" values="0;0;0.8;0.8;0;0" keyTimes="0;0.745;0.785;0.835;0.905;1" dur="9s" repeatCount="indefinite"/>
+  </rect>
+  <rect x="429.5" y="247.5" width="189" height="85" rx="9" fill="none" stroke="#FCD68D" stroke-width="2" opacity="0">
+    <animate attributeName="opacity" values="0;0;0.8;0.8;0;0" keyTimes="0;0.790;0.830;0.880;0.950;1" dur="9s" repeatCount="indefinite"/>
+  </rect>
+</g>
+<!-- fieldbook-motion:end -->
 </svg>
