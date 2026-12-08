@@ -11,6 +11,7 @@ on:
       - '.github/workflows/update-analytics.yml'
       - '.github/scripts/publish-analytics.py'
       - '.github/scripts/render_analytics.py'
+      - '.github/scripts/animated_cards.py'
 
 permissions: {}
 
@@ -47,11 +48,17 @@ jobs:
           token: ${{ github.token }}
           core_version: ''
           fail_on_error: 'true'
+      - name: Fetch public contribution streak snapshot
+        continue-on-error: true
+        run: |
+          curl --fail --silent --show-error --max-time 20 --max-filesize 65536 'https://streak-stats.demolab.com/?user=M0stafaAhmed&type=json' --output generated-analytics/streak.json
       - name: Transfer generated cards
         uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
         with:
           name: profile-analytics
-          path: generated-analytics/*.svg
+          path: |
+            generated-analytics/*.svg
+            generated-analytics/streak.json
           if-no-files-found: error
           retention-days: 1
 
@@ -76,7 +83,7 @@ jobs:
         shell: bash
         run: |
           set -euo pipefail
-          git add -- README.md assets/analytics/stats.svg assets/analytics/languages.svg
+          git add -- README.md assets/analytics/stats.svg assets/analytics/languages.svg assets/analytics/streak.svg
           if git diff --cached --quiet; then
             echo "Analytics unchanged"
             exit 0

@@ -3,6 +3,7 @@ from decimal import Decimal
 from html import escape
 import re
 import xml.etree.ElementTree as ET
+from animated_cards import LANGUAGE_STYLE, language_motion
 
 SVG = '{http://www.w3.org/2000/svg}'
 BG, PANEL, BORDER = '#0C1322', '#142238', '#40526C'
@@ -71,7 +72,7 @@ def render_languages(data):
         entries.append((name, share))
     if not 1 <= len(entries) <= 6 or sum(Decimal(p) for _, p in entries) > Decimal('100.06'):
         raise ValueError('Unexpected language distribution')
-    body = label(24, 38, 'Repository languages', 29, VIOLET, 700)
+    body = LANGUAGE_STYLE + label(24, 38, 'Repository languages', 29, VIOLET, 700)
     for i, (name, share) in enumerate(entries):
         y = 65 + i * 53
         short = name if len(name) <= 20 else name[:19] + '…'
@@ -81,6 +82,7 @@ def render_languages(data):
         width = Decimal(592) * Decimal(share) / 100
         if width:
             body += rect(24, y + 25, format(width, 'f'), 10, COLORS[i], 'none', min(5, width / 2))
+            body += language_motion(i, y + 25, width)
     height = 65 + len(entries) * 53 + 42
     body += label(24, height - 20, 'Reported code distribution · not proficiency', 20, MUTED)
     return card('Repository languages', '; '.join(f'{name}: {share}%' for name, share in entries), height, body)
