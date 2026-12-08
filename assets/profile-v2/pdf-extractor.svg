@@ -2,4 +2,68 @@
 <title id="title">PDF Image Extractor model</title><desc id="desc">Select a PDF, extract embedded image bytes through PyMuPDF, save output files. Not page screenshots.</desc>
 <rect x="1" y="1" width="638" height="205" rx="16" fill="#0C1322" stroke="#40526C" stroke-width="2"/>
 <g font-family="Arial, Helvetica, sans-serif"><text x="20" y="34" font-size="29" font-weight="700" text-anchor="start" fill="#F1F5F9">PDF image extraction</text><g transform="translate(36 60) scale(1.8)"><path d="M5 2h15l9 9v23H5zM20 2v9h9M10 17h14M10 23h14M10 29h9" stroke="#FDA4AF" stroke-width="2.3" fill="none" stroke-linecap="round" stroke-linejoin="round" /></g><text x="67" y="151" font-size="22" font-weight="700" text-anchor="middle" fill="#C3D1E4">PDF</text><path d="M111 92H191" stroke="#40526C" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" /><circle cx="191" cy="92" r="4" fill="#67E8F9" stroke="none"/><rect x="201" y="60" width="177" height="94" rx="10" fill="#142238" stroke="#40526C"/><text x="289" y="96" font-size="28" font-weight="700" text-anchor="middle" fill="#67E8F9">PyMuPDF</text><text x="289" y="128" font-size="23" font-weight="500" text-anchor="middle" fill="#C3D1E4">Image bytes</text><path d="M378 105H457" stroke="#40526C" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" /><circle cx="457" cy="105" r="4" fill="#67E8F9" stroke="none"/><g transform="translate(480 59) scale(1.9)"><path d="M2 8h12l4 5h14v18H2z" stroke="#FCD68D" stroke-width="2.3" fill="none" stroke-linecap="round" stroke-linejoin="round" /></g><g transform="translate(522 76) scale(1)"><path d="M3 5h27v25H3zM7 25l7-8 5 5 4-5 4 8M23 11h.1" stroke="#86EFAC" stroke-width="2.3" fill="none" stroke-linecap="round" stroke-linejoin="round" /></g><text x="536" y="151" font-size="22" font-weight="700" text-anchor="middle" fill="#C3D1E4">Output files</text><text x="320" y="188" font-size="23" font-weight="600" text-anchor="middle" fill="#C4B5FD">Embedded objects · Not page screenshots</text></g>
+<!-- pdf-extractor-motion:start -->
+<style>
+.pdf-extractor-motion { pointer-events: none; }
+@media (prefers-reduced-motion: reduce) {
+  .pdf-extractor-motion { display: none !important; }
+}
+</style>
+<defs><g id="pdf-extractor-image-object"><rect x="-14" y="-13" width="28" height="26" rx="3" fill="#142238" stroke="#86EFAC" stroke-width="1.5"/><circle cx="6" cy="-6" r="2.3" fill="#FCD68D"/><path d="M-11 9l7-10 5 6 4-4 6 8Z" fill="#C4B5FD" stroke="#86EFAC" stroke-width=".75" stroke-linejoin="round"/></g></defs>
+<g class="pdf-extractor-motion" aria-hidden="true">
+  <!-- Identify a raster object embedded in the document, not the whole page. -->
+  <g opacity="0">
+    <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.07;0.89;0.97;1" dur="12s" repeatCount="indefinite"/>
+    <rect x="51" y="87" width="33" height="33" rx="2" fill="#0C1322"/>
+    <use href="#pdf-extractor-image-object" transform="translate(67.5 103)"/>
+  </g>
+  <rect x="49" y="87" width="37" height="32" rx="4" fill="none" stroke="#86EFAC" stroke-width="1.6" stroke-dasharray="5 3" opacity="0">
+    <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.07;0.12;0.22;0.29;1" dur="12s" repeatCount="indefinite"/>
+    <animate attributeName="stroke-dashoffset" values="0;0;-16;-16" keyTimes="0;0.07;0.29;1" dur="12s" repeatCount="indefinite"/>
+  </rect>
+  <!-- The source remains visible while a duplicate object leaves the PDF. -->
+  <g opacity="0">
+    <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.17;0.19;0.32;0.36;1" dur="12s" repeatCount="indefinite"/>
+    <animateTransform attributeName="transform" type="translate" values="67.5 103;67.5 103;114 92;184 92;184 92" keyTimes="0;0.17;0.23;0.33;1" dur="12s" repeatCount="indefinite"/>
+    <g>
+      <animateTransform attributeName="transform" type="scale" values="1;1;.8;.8" keyTimes="0;0.17;0.24;1" dur="12s" repeatCount="indefinite"/>
+      <use href="#pdf-extractor-image-object"/>
+    </g>
+  </g>
+  <!-- Byte extraction: the object becomes a stylized sequence of byte blocks.
+       The source document and existing PyMuPDF labels are never replaced. -->
+  <rect x="202.5" y="61.5" width="174" height="91" rx="9" fill="none" stroke="#67E8F9" stroke-width="2" opacity="0">
+    <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.31;0.36;0.56;0.63;1" dur="12s" repeatCount="indefinite"/>
+  </rect>
+  <g opacity="0">
+    <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.34;0.38;0.56;0.61;1" dur="12s" repeatCount="indefinite"/>
+    <rect x="215" y="138" width="10" height="7" rx="1.5" fill="#67E8F9" opacity="0"><animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.350;0.370;1" dur="12s" repeatCount="indefinite"/></rect>
+    <rect x="230.5" y="138" width="10" height="7" rx="1.5" fill="#C4B5FD" opacity="0"><animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.368;0.388;1" dur="12s" repeatCount="indefinite"/></rect>
+    <rect x="246" y="138" width="10" height="7" rx="1.5" fill="#86EFAC" opacity="0"><animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.386;0.406;1" dur="12s" repeatCount="indefinite"/></rect>
+    <rect x="261.5" y="138" width="10" height="7" rx="1.5" fill="#67E8F9" opacity="0"><animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.404;0.424;1" dur="12s" repeatCount="indefinite"/></rect>
+    <rect x="277" y="138" width="10" height="7" rx="1.5" fill="#C4B5FD" opacity="0"><animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.422;0.442;1" dur="12s" repeatCount="indefinite"/></rect>
+    <rect x="292.5" y="138" width="10" height="7" rx="1.5" fill="#86EFAC" opacity="0"><animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.440;0.460;1" dur="12s" repeatCount="indefinite"/></rect>
+    <rect x="308" y="138" width="10" height="7" rx="1.5" fill="#67E8F9" opacity="0"><animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.458;0.478;1" dur="12s" repeatCount="indefinite"/></rect>
+    <rect x="323.5" y="138" width="10" height="7" rx="1.5" fill="#C4B5FD" opacity="0"><animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.476;0.496;1" dur="12s" repeatCount="indefinite"/></rect>
+    <rect x="339" y="138" width="10" height="7" rx="1.5" fill="#86EFAC" opacity="0"><animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.494;0.514;1" dur="12s" repeatCount="indefinite"/></rect>
+    <rect x="354.5" y="138" width="10" height="7" rx="1.5" fill="#67E8F9" opacity="0"><animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.512;0.532;1" dur="12s" repeatCount="indefinite"/></rect>
+    <rect x="214" y="136" width="3" height="11" rx="1" fill="#F1F5F9" opacity=".85">
+      <animate attributeName="x" values="214;214;365;365" keyTimes="0;0.35;0.55;1" dur="12s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+  <!-- The same image identity reappears at the output and travels to its folder. -->
+  <g opacity="0">
+    <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.57;0.61;0.75;0.78;1" dur="12s" repeatCount="indefinite"/>
+    <animateTransform attributeName="transform" type="translate" values="392 105;392 105;450 105;480 95;538.5 93.5;538.5 93.5" keyTimes="0;0.57;0.65;0.69;0.75;1" dur="12s" repeatCount="indefinite"/>
+    <use href="#pdf-extractor-image-object"/>
+  </g>
+  <g opacity="0">
+    <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.73;0.77;0.89;0.97;1" dur="12s" repeatCount="indefinite"/>
+    <use href="#pdf-extractor-image-object" transform="translate(538.5 93.5)"/>
+    <path d="M486 77h25l8 10h19v12" fill="none" stroke="#FCD68D" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="569" cy="83" r="10" fill="#183D36" stroke="#86EFAC" stroke-width="1.4"/>
+    <path d="m564 83 3 3 6-7" fill="none" stroke="#86EFAC" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+</g>
+<!-- pdf-extractor-motion:end -->
 </svg>
