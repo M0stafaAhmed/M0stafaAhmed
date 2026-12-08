@@ -7,20 +7,33 @@ import json
 LANGUAGE_STYLE = '<style>@media(prefers-reduced-motion:reduce){.language-motion{display:none!important}}</style>'
 
 
-def language_motion(i, y, width):
-    if not 0 < width <= 592:
-        raise ValueError('Unexpected bar width')
-    end = format(Decimal(24) + width, 'f')
-    w = format(width, 'f')
-    radius = min(5, width / 2)
-    return (f'<defs><clipPath id="lang-clip-{i}"><rect x="24" y="{y}" width="{w}" height="10" rx="{radius}"/></clipPath>'
-            f'<linearGradient id="lang-shine-{i}"><stop offset="0" stop-color="#FFFFFF" stop-opacity="0"/>'
-            '<stop offset=".5" stop-color="#FFFFFF" stop-opacity=".55"/><stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/>'
-            '</linearGradient></defs>'
-            f'<g class="language-motion" aria-hidden="true" pointer-events="none" clip-path="url(#lang-clip-{i})">'
-            f'<rect x="-24" y="{y}" width="48" height="10" fill="url(#lang-shine-{i})">'
-            f'<animate attributeName="x" values="-24;-24;{end};{end}" keyTimes="0;.08;.52;1" dur="8s" begin="{i / 2:g}s" repeatCount="indefinite"/>'
-            '</rect></g>')
+def language_motion(i, y, width, color, count):
+    if not 0 <= width <= 592 or not 0 <= i < count <= 6:
+        raise ValueError('Unexpected language motion geometry')
+    duration = 2 * count + 1
+    start, end = i * 2, i * 2 + 1.8
+    def timing(seconds):
+        return ';'.join(f'{s / duration:.9f}' for s in seconds)
+    # One row at a time; the border and fill pulse stay visible even on tiny bars.
+    opacity = (f'<animate attributeName="opacity" values="0;0;1;1;0;0" '
+               f'keyTimes="{timing([0, start + .05, start + .25, start + 1.45, end, duration])}" '
+               f'dur="{duration}s" repeatCount="indefinite"/>')
+    row = (f'<g class="language-motion" aria-hidden="true" pointer-events="none" opacity="0">{opacity}'
+           f'<rect x="13" y="{y - 34}" width="614" height="51" rx="9" fill="{color}" fill-opacity=".07" stroke="{color}" stroke-width="2"/>'
+           f'<path d="M15 {y - 25}V{y + 7}" stroke="{color}" stroke-width="4" stroke-linecap="round"/>')
+    if width:
+        w = format(width, 'f')
+        radius = min(5, width / 2)
+        head = min(Decimal(76), width)
+        right = Decimal(24) + width
+        row += (f'<defs><clipPath id="lang-clip-{i}"><rect x="24" y="{y}" width="{w}" height="10" rx="{radius}"/></clipPath></defs>'
+                f'<g clip-path="url(#lang-clip-{i})">'
+                f'<rect x="24" y="{y}" width="{w}" height="10" fill="#FFFFFF" opacity=".36"/>'
+                f'<rect x="{24 - head}" y="{y}" width="{head}" height="10" fill="#FFFFFF" opacity=".92">'
+                f'<animate attributeName="x" values="{24 - head};{24 - head};{right};{right}" '
+                f'keyTimes="{timing([0, start + .25, start + 1.45, duration])}" dur="{duration}s" repeatCount="indefinite"/>'
+                '</rect></g>')
+    return row + '</g>'
 
 
 def _number(value):

@@ -82,7 +82,7 @@ def render_languages(data):
         width = Decimal(592) * Decimal(share) / 100
         if width:
             body += rect(24, y + 25, format(width, 'f'), 10, COLORS[i], 'none', min(5, width / 2))
-            body += language_motion(i, y + 25, width)
+        body += language_motion(i, y + 25, width, COLORS[i], len(entries))
     height = 65 + len(entries) * 53 + 42
     body += label(24, height - 20, 'Reported code distribution · not proficiency', 20, MUTED)
     return card('Repository languages', '; '.join(f'{name}: {share}%' for name, share in entries), height, body)
