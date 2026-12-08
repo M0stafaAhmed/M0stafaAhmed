@@ -184,10 +184,10 @@ I document failed hypotheses and prerequisites along with successful reproductio
 <div align="center">
 
 <a href="https://github.com/M0stafaAhmed?tab=overview">
-  <img src="https://github-readme-stats.vercel.app/api?username=M0stafaAhmed&amp;show_icons=true&amp;hide_rank=true&amp;theme=transparent&amp;bg_color=0B1020&amp;title_color=67E8F9&amp;text_color=CBD5E1&amp;icon_color=A78BFA&amp;border_color=26354E&amp;hide_border=false&amp;border_radius=12" alt="Live GitHub overview statistics for Mostafa Ahmed" height="165" />
+  <img src="./assets/analytics/stats.svg" alt="Live GitHub overview statistics for Mostafa Ahmed" height="165" />
 </a>
 <a href="https://github.com/M0stafaAhmed?tab=repositories">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=M0stafaAhmed&amp;layout=compact&amp;langs_count=6&amp;theme=transparent&amp;bg_color=0B1020&amp;title_color=67E8F9&amp;text_color=CBD5E1&amp;border_color=26354E&amp;hide_border=false&amp;border_radius=12" alt="GitHub repository language distribution for Mostafa Ahmed" height="165" />
+  <img src="./assets/analytics/languages.svg" alt="GitHub repository language distribution for Mostafa Ahmed" height="165" />
 </a>
 
 <a href="https://github.com/M0stafaAhmed?tab=contributions">
