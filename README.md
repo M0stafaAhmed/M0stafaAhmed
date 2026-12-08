@@ -125,11 +125,15 @@ I document failed hypotheses and prerequisites along with successful reproductio
   <img src="./assets/analytics/languages.svg" width="640" alt="Reported repository language distribution by code share, not professional proficiency." />
 </a>
 
+<a href="https://github.com/M0stafaAhmed?tab=overview">
+  <img src="https://streak-stats.demolab.com/?user=M0stafaAhmed&amp;theme=dark&amp;background=0C1322&amp;border=40526C&amp;ring=C4B5FD&amp;fire=22D3EE&amp;currStreakLabel=67E8F9&amp;sideLabels=C3D1E4&amp;dates=C3D1E4&amp;stroke=40526C&amp;hide_border=false" alt="GitHub contribution streak statistics for Mostafa Ahmed" width="640" />
+</a>
+
 </div>
 
 [Contribution history](https://github.com/M0stafaAhmed?tab=overview) · [Explore repositories](https://github.com/M0stafaAhmed?tab=repositories)
 
-<sub>Locally stored snapshots are refreshed by the existing daily analytics workflow. Public counts and language shares reflect the generator's scope and may be cached or incomplete; they are not measures of professional proficiency.</sub>
+<sub>The two local analytics snapshots are refreshed by the existing daily workflow. Contribution streaks are provided separately by the external GitHub Readme Streak Stats service. Public metrics may be cached or incomplete; repository language shares are not measures of professional proficiency.</sub>
 
 ## Connect
 
