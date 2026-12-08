@@ -23,12 +23,14 @@ I'm a cybersecurity practitioner and Electronics & Communications Engineer with 
 
 An Astro-powered, sanitized collection of authorized training walkthroughs, attack-path explanations, methodologies, and reusable technical notes.
 
-**45 pages · 5 machines · 74 original SVG diagrams**
+**45 pages · 5 documented machines · 6 reusable PoC guides · 6 indexed scripts and helpers**
 
-![0xFieldbook conceptual publication model: structured Markdown, redaction and validation, searchable published pages.](./assets/profile-v2/fieldbook.svg)
+![0xFieldbook publication model: five machines, six reusable PoC guides and six indexed locally developed scripts and helpers. Technical diagrams explain attack paths, timelines, methodologies and PoC blueprints.](./assets/profile-v2/fieldbook.svg)
 
 - Structured Markdown, responsive reading layouts, dual themes, and Pagefind search.
 - Source-level redaction and publication checks for sensitive flags and endpoints.
+- Reusable PoC guides and an index of locally developed payload scripts, execution helpers and diagnostic utilities, including unsuccessful and partially validated experiments.
+- Technical diagrams explain attack chains, examination timelines, methodology decisions and PoC execution flows.
 - Reproducible technical narratives with evidence and documented limitations.
 
 <sub>Astro · TypeScript · Markdown · Pagefind · Security documentation</sub>
