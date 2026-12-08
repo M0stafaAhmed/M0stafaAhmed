@@ -118,19 +118,18 @@ I document failed hypotheses and prerequisites along with successful reproductio
 <div align="center">
 
 <a href="https://github.com/M0stafaAhmed?tab=overview">
-  <img src="./assets/analytics/stats.svg" alt="Live GitHub overview statistics for Mostafa Ahmed" height="165" />
+  <img src="./assets/analytics/stats.svg" width="640" alt="Public GitHub activity snapshot: stars, commits in the last year, pull requests, issues and repositories contributed to." />
 </a>
+
 <a href="https://github.com/M0stafaAhmed?tab=repositories">
-  <img src="./assets/analytics/languages.svg" alt="GitHub repository language distribution for Mostafa Ahmed" height="165" />
+  <img src="./assets/analytics/languages.svg" width="640" alt="Reported repository language distribution by code share, not professional proficiency." />
 </a>
-
-<a href="https://github.com/M0stafaAhmed?tab=contributions">
-  <img src="https://streak-stats.demolab.com/?user=M0stafaAhmed&amp;theme=dark&amp;background=0B1020&amp;border=26354E&amp;ring=8B5CF6&amp;fire=22D3EE&amp;currStreakLabel=67E8F9&amp;sideLabels=CBD5E1&amp;dates=94A3B8&amp;stroke=26354E&amp;hide_border=false" alt="GitHub contribution streak statistics for Mostafa Ahmed" width="76%" />
-</a>
-
-<p><sub>Dynamic cards use public GitHub information and third-party services; figures can be cached or incomplete. Repository language distribution is not a measure of professional proficiency.</sub></p>
 
 </div>
+
+[Contribution history](https://github.com/M0stafaAhmed?tab=overview) · [Explore repositories](https://github.com/M0stafaAhmed?tab=repositories)
+
+<sub>Locally stored snapshots are refreshed by the existing daily analytics workflow. Public counts and language shares reflect the generator's scope and may be cached or incomplete; they are not measures of professional proficiency.</sub>
 
 ## Connect
 
