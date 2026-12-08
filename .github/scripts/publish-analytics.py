@@ -2,6 +2,7 @@ from pathlib import Path
 import re
 import sys
 import xml.etree.ElementTree as ET
+from render_analytics import render
 
 SVG = '{http://www.w3.org/2000/svg}'
 CARDS = {'stats.svg': '/api?', 'languages.svg': '/api/top-langs/?'}
@@ -28,7 +29,7 @@ def validate(path):
 
 
 def publish(source, repo):
-    cards = {name: validate(source / name) for name in CARDS}
+    cards = render({name: validate(source / name) for name in CARDS})
     readme = repo / 'README.md'
     original = readme.read_text(encoding='utf-8')
     updated = original

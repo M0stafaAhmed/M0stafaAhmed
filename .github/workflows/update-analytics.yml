@@ -10,6 +10,7 @@ on:
     paths:
       - '.github/workflows/update-analytics.yml'
       - '.github/scripts/publish-analytics.py'
+      - '.github/scripts/render_analytics.py'
 
 permissions: {}
 
