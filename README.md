@@ -69,7 +69,7 @@ Interactive seven-level learning platform covering CLI fundamentals, scripting, 
 
 <sub>Zsh · JavaScript · Interactive education</sub>
 
-![Zsh curriculum concept: seven progressive levels with topics, quizzes and progress tracking.](./assets/profile-v2/zsh-academy.svg)
+![Zsh Mastery Academy: seven levels and 18 technical topics across command foundation, scripting engineering and pentest automation, with illustrative code examples and learning support.](./assets/profile-v2/zsh-academy.svg)
 
 ### [Linux Administration Reference](https://github.com/M0stafaAhmed/Linux-from-Basics-Professional-)
 
