@@ -77,7 +77,7 @@ Task-oriented reference for permissions, processes, services, networking, storag
 
 <sub>Linux · System administration · Technical documentation</sub>
 
-![Linux administration reference domains: files and access, processes, services, networking, storage and troubleshooting.](./assets/profile-v2/linux-reference.svg)
+![Linux administration reference: task-oriented domain map of files and access, processes, services and logs, networking, storage, packages and security, with illustrative troubleshooting probes.](./assets/profile-v2/linux-reference.svg)
 
 ## Technical capabilities
 
