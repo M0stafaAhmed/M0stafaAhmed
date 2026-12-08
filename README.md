@@ -103,7 +103,7 @@ Task-oriented reference for permissions, processes, services, networking, storag
 
 <div align="center">
 
-<img src="./assets/profile-v2/security-workflow.svg" width="680" alt="Security workflow: Scope authorized boundaries, Discover the attack surface, Validate findings, Demonstrate impact, Document evidence and limitations." />
+<img src="./assets/profile-v2/security-workflow.svg" width="680" alt="Evidence-first security assessment: authorized scope, discovery, validation with controls, supported impact and documentation; unsupported hypotheses return to discovery or remain unresolved." />
 
 <sub>Authorized scope · Repeatable steps · Explicit evidence · Honest limitations</sub>
 
