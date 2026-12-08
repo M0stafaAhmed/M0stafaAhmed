@@ -1,0 +1,86 @@
+name: Update profile analytics
+
+on:
+  schedule:
+    - cron: '0 6 * * *'
+      timezone: Africa/Cairo
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/update-analytics.yml'
+      - '.github/scripts/publish-analytics.py'
+
+permissions: {}
+
+concurrency:
+  group: profile-analytics
+  cancel-in-progress: false
+
+jobs:
+  generate:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        with:
+          persist-credentials: false
+      - name: Generate public overview card
+        uses: stats-organization/github-readme-stats-action@e867442cca6115477f84d4b8c37dc6f340df6dbe # v2; locked core 2.3.1
+        with:
+          card: stats
+          options: 'username=M0stafaAhmed&show_icons=true&hide_rank=true&theme=transparent&bg_color=0B1020&title_color=67E8F9&text_color=CBD5E1&icon_color=A78BFA&border_color=26354E&hide_border=false&border_radius=12'
+          path: generated-analytics/stats.svg
+          token: ${{ github.token }}
+          core_version: ''
+          fail_on_error: 'true'
+      - name: Generate public languages card
+        uses: stats-organization/github-readme-stats-action@e867442cca6115477f84d4b8c37dc6f340df6dbe
+        with:
+          card: top-langs
+          options: 'username=M0stafaAhmed&layout=compact&langs_count=6&theme=transparent&bg_color=0B1020&title_color=67E8F9&text_color=CBD5E1&icon_color=A78BFA&border_color=26354E&hide_border=false&border_radius=12'
+          path: generated-analytics/languages.svg
+          token: ${{ github.token }}
+          core_version: ''
+          fail_on_error: 'true'
+      - name: Transfer generated cards
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
+        with:
+          name: profile-analytics
+          path: generated-analytics/*.svg
+          if-no-files-found: error
+          retention-days: 1
+
+  publish:
+    needs: generate
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        with:
+          ref: main
+      - uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093 # v4
+        with:
+          name: profile-analytics
+          path: generated-analytics
+      - name: Validate both cards and update README
+        run: python3 .github/scripts/publish-analytics.py generated-analytics .
+      - name: Publish only changed cards
+        shell: bash
+        run: |
+          set -euo pipefail
+          git add -- README.md assets/analytics/stats.svg assets/analytics/languages.svg
+          if git diff --cached --quiet; then
+            echo "Analytics unchanged"
+            exit 0
+          fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'Refresh public profile analytics'
+          git push origin HEAD:main
