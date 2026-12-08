@@ -2,4 +2,62 @@
 <title id="title">LogSpire contextual log investigation</title><desc id="desc">Conceptual illustration of log extraction and event context, not actual log records or an application screenshot. Search, filter, inspect and export.</desc>
 <rect x="1" y="1" width="638" height="293" rx="16" fill="#0C1322" stroke="#40526C" stroke-width="2"/>
 <g font-family="Arial, Helvetica, sans-serif"><text x="22" y="37" font-size="32" font-weight="700" text-anchor="start" fill="#C4B5FD">LogSpire</text><text x="618" y="36" font-size="19" font-weight="700" text-anchor="end" fill="#C4B5FD">LOG REVIEW</text><rect x="20" y="56" width="600" height="186" rx="12" fill="#101A2B" stroke="#40526C"/><rect x="32" y="68" width="576" height="33" rx="6" fill="#203049" stroke="none"/><g transform="translate(42 72) scale(0.65)"><path d="M5 2h15l9 9v23H5zM20 2v9h9M10 17h14M10 23h14M10 29h9" stroke="#C4B5FD" stroke-width="2.3" fill="none" stroke-linecap="round" stroke-linejoin="round" /></g><text x="73" y="91" font-size="23" font-weight="600" text-anchor="start" fill="#C3D1E4">Dated application logs</text><text x="40" y="131" font-size="23" font-weight="700" text-anchor="start" fill="#C3D1E4">Context</text><text x="323" y="131" font-size="23" font-weight="700" text-anchor="start" fill="#C3D1E4">Event details</text><path d="M305 109V226" stroke="#40526C" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" /><circle cx="46" cy="144" r="3.5" fill="#71839C" stroke="none"/><path d="M59 144h206" stroke="#71839C" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round" /><circle cx="46" cy="163" r="3.5" fill="#71839C" stroke="none"/><path d="M59 163h162" stroke="#71839C" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round" /><circle cx="46" cy="182" r="3.5" fill="#FDA4AF" stroke="none"/><path d="M59 182h218" stroke="#FDA4AF" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round" /><circle cx="46" cy="201" r="3.5" fill="#71839C" stroke="none"/><path d="M59 201h181" stroke="#71839C" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round" /><rect x="318" y="140" width="276" height="34" rx="7" fill="#302338" stroke="#75455B"/><text x="330" y="164" font-size="23" font-weight="700" text-anchor="start" fill="#FDA4AF">Error event</text><text x="330" y="195" font-size="22" font-weight="500" text-anchor="start" fill="#C3D1E4">Module · Reason</text><text x="330" y="222" font-size="22" font-weight="500" text-anchor="start" fill="#C3D1E4">Line · Context</text><g transform="translate(24 255) scale(0.65)"><path d="M13 2a11 11 0 1 0 0 22 11 11 0 1 0 0-22M22 22l10 10" stroke="#67E8F9" stroke-width="2.3" fill="none" stroke-linecap="round" stroke-linejoin="round" /></g><text x="57" y="277" font-size="25" font-weight="600" text-anchor="start" fill="#F1F5F9">Search · Filter · Inspect · Export</text></g>
+<!-- logspire-motion:start -->
+<style>
+.logspire-motion { pointer-events: none; }
+@media (prefers-reduced-motion: reduce) {
+  .logspire-motion { display: none !important; }
+}
+</style>
+<defs>
+  <linearGradient id="logspire-scan" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#67E8F9" stop-opacity="0"/>
+    <stop offset=".2" stop-color="#67E8F9" stop-opacity=".7"/>
+    <stop offset=".8" stop-color="#67E8F9" stop-opacity=".7"/>
+    <stop offset="1" stop-color="#67E8F9" stop-opacity="0"/>
+  </linearGradient>
+  <clipPath id="logspire-context-clip"><rect x="35" y="136" width="259" height="78" rx="5"/></clipPath>
+</defs>
+<g class="logspire-motion" aria-hidden="true" font-family="Arial, Helvetica, sans-serif">
+  <!-- A parser sweep traverses the visible log lines. -->
+  <g clip-path="url(#logspire-context-clip)" opacity="0">
+    <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.04;0.26;0.29;1" dur="11s" repeatCount="indefinite"/>
+    <rect x="35" y="136" width="259" height="12" fill="#67E8F9" opacity=".09">
+      <animate attributeName="y" values="136;136;178;178" keyTimes="0;0.04;0.26;1" dur="11s" repeatCount="indefinite"/>
+    </rect>
+    <path d="M35 144H294" stroke="url(#logspire-scan)" stroke-width="2.5">
+      <animateTransform attributeName="transform" type="translate" values="0 0;0 0;0 38;0 38" keyTimes="0;0.04;0.26;1" dur="11s" repeatCount="indefinite"/>
+    </path>
+  </g>
+  <!-- Lock onto the error, then enclose its surrounding context. -->
+  <rect x="36" y="173" width="253" height="18" rx="4" fill="none" stroke="#FDA4AF" stroke-width="1.8" opacity="0">
+    <animate attributeName="opacity" values="0;0;1;0.55;1;1;0;0" keyTimes="0;0.25;0.29;0.34;0.39;0.83;0.91;1" dur="11s" repeatCount="indefinite"/>
+  </rect>
+  <path d="M39 155H34V210H39 M287 155H292V210H287" fill="none" stroke="#C4B5FD" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity="0">
+    <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.34;0.40;0.83;0.91;1" dur="11s" repeatCount="indefinite"/>
+  </path>
+  <!-- Extraction crosses the divider and selects the corresponding event. -->
+  <path d="M289 182H305V157H317" fill="none" stroke="#FDA4AF" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="53" stroke-dashoffset="53" opacity="0">
+    <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.39;0.42;0.62;0.69;1" dur="11s" repeatCount="indefinite"/>
+    <animate attributeName="stroke-dashoffset" values="53;53;0;0" keyTimes="0;0.39;0.50;1" dur="11s" repeatCount="indefinite"/>
+  </path>
+  <rect x="319.5" y="141.5" width="273" height="31" rx="6" fill="none" stroke="#FDA4AF" stroke-width="2" opacity="0">
+    <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.48;0.53;0.83;0.91;1" dur="11s" repeatCount="indefinite"/>
+  </rect>
+  <!-- Extracted fields receive independent check marks. -->
+  <path d="m568 188 5 5 9-10" fill="none" stroke="#86EFAC" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" opacity="0">
+    <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.53;0.57;0.85;0.92;1" dur="11s" repeatCount="indefinite"/>
+  </path>
+  <path d="m568 215 5 5 9-10" fill="none" stroke="#86EFAC" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" opacity="0">
+    <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.60;0.64;0.85;0.92;1" dur="11s" repeatCount="indefinite"/>
+  </path>
+  <!-- Illustrative export completion, not a real exported file. -->
+  <g opacity="0">
+    <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.74;0.79;0.89;0.97;1" dur="11s" repeatCount="indefinite"/>
+    <rect x="519" y="250" width="101" height="34" rx="7" fill="#183D36" stroke="#86EFAC"/>
+    <path d="M532 256h10l6 6v14h-16z M542 256v6h6 M536 269l3 3 5-6" stroke="#86EFAC" stroke-width="1.6" stroke-linejoin="round" fill="none"/>
+    <text x="556" y="273" font-size="17" font-weight="600" fill="#86EFAC">Export</text>
+  </g>
+</g>
+<!-- logspire-motion:end -->
 </svg>
