@@ -2,8 +2,8 @@
 
 <div align="center">
   <picture>
-    <source media="(prefers-reduced-motion: reduce)" srcset="./assets/profile-banner.svg" />
-    <img src="./assets/profile-banner-breathing.svg" width="100%" alt="Mostafa Ahmed — Penetration Testing, Web and API Security, Systems and Automation" />
+    <source media="(prefers-reduced-motion: reduce)" srcset="./assets/profile-v2/banner.svg" />
+    <img src="./assets/profile-v2/banner-breathing.svg" width="100%" alt="Mostafa Ahmed — Penetration Testing, Web and API Security, Systems and Automation" />
   </picture>
 </div>
 
@@ -25,6 +25,8 @@ An Astro-powered, sanitized collection of authorized training walkthroughs, atta
 
 **45 pages · 5 machines · 74 original SVG diagrams**
 
+![0xFieldbook conceptual publication model: structured Markdown, redaction and validation, searchable published pages.](./assets/profile-v2/fieldbook.svg)
+
 - Structured Markdown, responsive reading layouts, dual themes, and Pagefind search.
 - Source-level redaction and publication checks for sensitive flags and endpoints.
 - Reproducible technical narratives with evidence and documented limitations.
@@ -37,6 +39,8 @@ Browser-based reference for penetration-testing commands and practical workflows
 
 <sub>HTML · CSS · JavaScript · Reconnaissance · Security workflows</sub>
 
+![PwnRef concept: browse 34 categories and 141 cards, search and copy, keep local favorites. Static reference, no command execution.](./assets/profile-v2/pwnref.svg)
+
 ### [LogSpire — Desktop Log Analyzer](https://github.com/M0stafaAhmed/LogSpire)
 
 Windows desktop application for reviewing dated application logs, extracting error events with surrounding context, filtering findings, and investigating full logs in a searchable viewer.
@@ -46,6 +50,8 @@ Windows desktop application for reviewing dated application logs, extracting err
 - [Windows build and parser-test workflow](https://github.com/M0stafaAhmed/LogSpire/actions/workflows/windows-build.yml).
 
 <sub>Python · PyQt5 · Cython · PyInstaller</sub>
+
+![LogSpire concept: dated logs, contextual error extraction, search and export.](./assets/profile-v2/logspire.svg)
 
 ### [PDF Image Extractor](https://github.com/M0stafaAhmed/PDF-Image-Extractor)
 
@@ -91,7 +97,7 @@ Task-oriented reference for permissions, processes, services, networking, storag
 
 <div align="center">
 
-<img src="./assets/security-workflow.svg" width="680" alt="Security workflow: Scope authorized boundaries, Discover the attack surface, Validate findings, Demonstrate impact, Document evidence and limitations." />
+<img src="./assets/profile-v2/security-workflow.svg" width="680" alt="Security workflow: Scope authorized boundaries, Discover the attack surface, Validate findings, Demonstrate impact, Document evidence and limitations." />
 
 <sub>Authorized scope · Repeatable steps · Explicit evidence · Honest limitations</sub>
 
