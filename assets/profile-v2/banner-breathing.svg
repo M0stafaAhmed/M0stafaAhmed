@@ -1,15 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-labelledby="title desc">
   <title id="title">Mostafa Ahmed — Signal / Evidence</title>
   <desc id="desc">Dark navy cybersecurity portfolio banner with violet and cyan signals on the right; the name Mostafa Ahmed and penetration testing specialties on the left. The full name remains fixed in place while white lettering fades to half brightness and brightens again with a synchronized cyan halo; other signal accents animate separately.</desc>
-  <style>
-    @media (prefers-reduced-motion: reduce) {
-      .secondary-line { opacity: 0 !important; }
-      .primary-line { opacity: 1 !important; }
-      .motion { display: none !important; }
-      #nameHalo { opacity: 0 !important; }
-      #nameCore { opacity: 1 !important; }
-    }
-  </style>
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0" stop-color="#070B16"/>
