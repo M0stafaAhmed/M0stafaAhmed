@@ -11,7 +11,7 @@
 
 I'm a cybersecurity practitioner and Electronics & Communications Engineer with **professional penetration-testing experience** and a background in enterprise technical solutions. Based in Egypt, I investigate web applications, APIs and network-accessible services, reproduce security weaknesses in authorized environments, and document evidence, impact and remediation. My engineering foundation includes REST integrations, Windows/Linux troubleshooting and repeatable automation.
 
-[Portfolio](https://mostafa-ahmed-1970f.web.app/) · [LinkedIn](https://www.linkedin.com/in/mostafa-ahmed-abdelrazik) · [Repositories](https://github.com/M0stafaAhmed?tab=repositories)
+[Portfolio](https://mostafa-portfolio-m0stafaahmed.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/mostafa-ahmed-abdelrazik) · [Repositories](https://github.com/M0stafaAhmed?tab=repositories)
 
 [Selected work](#selected-work) · [Technical capabilities](#technical-capabilities) · [Professional background](#professional-background) · [Engineering activity](#github-analytics)
 
