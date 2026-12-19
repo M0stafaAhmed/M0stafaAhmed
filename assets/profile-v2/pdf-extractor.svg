@@ -5,9 +5,6 @@
 <!-- pdf-extractor-motion:start -->
 <style>
 .pdf-extractor-motion { pointer-events: none; }
-@media (prefers-reduced-motion: reduce) {
-  .pdf-extractor-motion { display: none !important; }
-}
 </style>
 <defs><g id="pdf-extractor-image-object"><rect x="-14" y="-13" width="28" height="26" rx="3" fill="#142238" stroke="#86EFAC" stroke-width="1.5"/><circle cx="6" cy="-6" r="2.3" fill="#FCD68D"/><path d="M-11 9l7-10 5 6 4-4 6 8Z" fill="#C4B5FD" stroke="#86EFAC" stroke-width=".75" stroke-linejoin="round"/></g></defs>
 <g class="pdf-extractor-motion" aria-hidden="true">
