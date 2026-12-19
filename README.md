@@ -139,7 +139,7 @@ I document failed hypotheses and prerequisites along with successful reproductio
 
 ## Connect
 
-[LinkedIn — Professional profile](https://www.linkedin.com/in/mostafa-ahmed-abdelrazik) · [Portfolio — Selected work](https://mostafa-ahmed-1970f.web.app/)
+[LinkedIn — Professional profile](https://www.linkedin.com/in/mostafa-ahmed-abdelrazik) · [Portfolio — Selected work](https://mostafa-portfolio-m0stafaahmed.vercel.app/)
 
 ---
 
