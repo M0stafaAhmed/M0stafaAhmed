@@ -5,9 +5,6 @@
 <!-- fieldbook-motion:start -->
 <style>
 .fieldbook-motion { pointer-events: none; }
-@media (prefers-reduced-motion: reduce) {
-  .fieldbook-motion { display: none !important; }
-}
 </style>
 <g class="fieldbook-motion" aria-hidden="true">
   <!-- Source: illuminate the document stage. -->
