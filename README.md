@@ -2,7 +2,6 @@
 
 <div align="center">
   <picture>
-    <source media="(prefers-reduced-motion: reduce)" srcset="./assets/profile-v2/banner.svg" />
     <img src="./assets/profile-v2/banner-breathing.svg" width="100%" alt="Mostafa Ahmed — Penetration Testing, Web and API Security, Systems and Automation" />
   </picture>
 </div>
